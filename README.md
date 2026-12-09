@@ -1,60 +1,60 @@
 
 # Gustavo Henrique Diaz Costa
-### QA Analyst Junior | Manual Testing | API Testing
+### QA Analyst Junior | Pruebas Manuales | Testing de API
 
-📍 Mieres, Asturias, Spain  
+📍 Mieres, Asturias, España  
 📧 gustavohlelis@gmail.com  
 📞 640680777  
 🔗 GitHub: https://github.com/Lelis07
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Sobre mí
 
-Junior QA Analyst with training in software testing, focused on quality assurance, test design, web application testing and API testing.
+Analista QA Junior con formación en pruebas de software, enfocado en el aseguramiento de la calidad, diseño de pruebas, testing de aplicaciones web y pruebas de API.
 
-I am currently developing practical projects to strengthen my technical skills and build experience in software quality assurance.
+Actualmente estoy desarrollando proyectos prácticos para reforzar mis conocimientos técnicos y adquirir experiencia en el área de calidad de software.
 
-## 🧪 Technical Skills
+## 🧪 Competencias técnicas
 
-- Test design
-- Web application testing
-- API testing
-- Mobile application testing
-- SQL fundamentals
-- Introduction to test automation
-- Web test automation
+- Diseño de pruebas (Test Design)
+- Pruebas de aplicaciones web
+- Pruebas de API
+- Pruebas de aplicaciones móviles
+- Fundamentos de bases de datos (SQL)
+- Introducción a la automatización de pruebas
+- Automatización de pruebas de aplicaciones web
 
-## 🛠️ Tools and Technologies
+## 🛠️ Herramientas y tecnologías
 
 - Postman
 - SQL
 - Python
 - JSON
 - Selenium
-- Git and GitHub
+- Git y GitHub
 
-## 📂 QA Portfolio Projects
+## 📂 Proyectos de QA
 
-Projects and practical exercises will be added here:
+En este repositorio iré incorporando proyectos y ejercicios prácticos relacionados con:
 
-- Web Application Testing
-- Test Cases and Checklists
-- Bug Reports
-- API Testing with Postman
-- SQL Exercises
-- Test Automation
+- Testing de aplicaciones web
+- Casos de prueba y checklists
+- Informes de errores (Bug Reports)
+- Pruebas de API con Postman
+- Ejercicios de SQL
+- Automatización de pruebas
 
-## 🎓 Education
+## 🎓 Formación académica
 
-**QA Analyst — TripleTen**  
-March 2026 – August 2026
+**Analista QA — TripleTen**  
+Marzo de 2026 – Agosto de 2026
 
-**Administration — UNINOVE**  
+**Administración — UNINOVE**  
 2019 – 2021
 
-## 🌍 Languages
+## 🌍 Idiomas
 
-- Portuguese: Native
-- Spanish: Advanced
-- English: Intermediate
+- Portugués: Nativo
+- Español: Avanzado
+- Inglés: Intermedio
