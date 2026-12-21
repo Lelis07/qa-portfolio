@@ -58,5 +58,5 @@ Março de 2026 – Agosto de 2026
 ## 🌍 Idiomas
 
 - Português: Nativo
-- Espanhol: Avançado
-- Inglês: Intermediário
+- Espanhol: C2
+- Inglês: B1
