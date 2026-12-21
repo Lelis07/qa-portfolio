@@ -1,92 +1,56 @@
+# Urban Scooter — Testes Web e de API
 
-# Urban Scooter — Web & API Testing
+**Idiomas:** [Español](README.md) | [Português](README.pt-BR.md)
 
-## Descripción del proyecto
+Projeto prático de QA realizado durante a minha formação como Analista de QA na TripleTen.
 
-Proyecto práctico de QA realizado durante mi formación como Analista QA en TripleTen.
+## 🎯 Objetivo do projeto
 
-El objetivo fue validar el funcionamiento de la aplicación web Urban Scooter y comprobar los endpoints de la API relacionados con la creación y eliminación de repartidores.
+Validar o formulário de pedido da aplicação web Urban Scooter e verificar os endpoints da API de criação e exclusão de entregadores.
 
-## 1. Pruebas de aplicaciones web
+## 🧪 Metodologia
 
-Se diseñaron y ejecutaron casos de prueba funcionales y negativos para validar los campos del formulario "About Customer", correspondiente a la primera etapa del proceso de pedido.
+### Testes web
+Casos de teste funcionais, positivos e negativos, para o formulário "About Customer" (primeira etapa do pedido).
 
-### Campos probados
+- **Campos:** nome, sobrenome, endereço, estação de metrô e telefone
+- **Técnicas:** classes de equivalência, análise de valores limite, campos obrigatórios, caracteres permitidos e não permitidos
+- **Ambiente:** Google Chrome 85 ou superior e Opera 71 ou superior, resolução 1280 × 720
 
-- Nombre
-- Apellido
-- Dirección
-- Estación de metro
-- Teléfono
+### Testes de API
 
-### Técnicas y escenarios
+| Operação | Endpoint | Cenários |
+| --- | --- | --- |
+| Criar entregador | `POST /api/v1/courier` | Criação correta, login existente, sem login, sem password |
+| Excluir entregador | `DELETE /api/v1/courier/:id` | Existente, duas vezes, inexistente, ID vazio, sem ID |
 
-- Clases de equivalencia
-- Análisis de valores límite
-- Validaciones de campos obligatorios
-- Validación de caracteres permitidos y no permitidos
-- Pruebas positivas y negativas
+**Códigos HTTP verificados:** 201, 200, 400, 404 e 409
 
-### Entorno de pruebas
+## 📊 Resultado
 
-- Navegadores: Google Chrome y Opera
-- Resolución: 1280 × 720
-- Versiones: Chrome 85 o superior y Opera 71 o superior
+- **Web:** foram identificados defeitos nas validações dos campos do formulário, documentados no Jira.
+- **API:** 9 casos executados, 9 aprovados, 0 com falha.
 
-## 2. Pruebas de API
+## 🛠️ Ferramentas utilizadas
 
-Se diseñaron y ejecutaron casos de prueba para los endpoints de creación y eliminación de repartidores.
+Jira · Google Chrome · Opera · GitHub
 
-### Operaciones probadas
+## 📚 O que aprendi
 
-**Crear repartidor**
-- Creación correcta de un repartidor.
-- Intento de creación con un login existente.
-- Solicitud sin el parámetro login.
-- Solicitud sin el parámetro password.
+- Criar e executar casos de teste positivos e negativos
+- Aplicar classes de equivalência e análise de valores limite
+- Identificar e documentar defeitos no Jira
+- Validar uma API pelos códigos HTTP
 
-**Eliminar repartidor**
-- Eliminación de un repartidor existente.
-- Intento de eliminar dos veces el mismo repartidor.
-- Eliminación de un repartidor inexistente.
-- Solicitud con ID vacío.
-- Solicitud sin el parámetro ID.
+## 🚀 Melhorias possíveis
 
-### Códigos HTTP verificados
+- Automatizar os 9 casos de API com Python e Pytest
+- Adicionar capturas como evidência dos resultados
+- Ampliar a cobertura para as próximas etapas do pedido e outros endpoints
 
-- 201 Created
-- 200 OK
-- 400 Bad Request
-- 404 Not Found
-- 409 Conflict
+## 📁 Como ver o projeto
 
-## 3. Resultados
-
-Durante las pruebas web se identificaron defectos relacionados con las validaciones de los campos del formulario.
-
-Los defectos fueron documentados en Jira.
-
-Las pruebas de API incluidas en el documento del proyecto registraron los resultados esperados y reales como aprobados.
-
-## 4. Documentación
-
-- [Casos de prueba web](web-testing/test-cases.md)
-- [Informes de errores](web-testing/bug-reports.md)
-- [Casos de prueba de API](api-testing/test-cases.md)
-
-## 5. Competencias demostradas
-
-- Diseño y ejecución de casos de prueba.
-- Pruebas funcionales manuales.
-- Pruebas positivas y negativas.
-- Análisis de valores límite.
-- Clases de equivalencia.
-- Identificación y documentación de defectos.
-- Validación de API y códigos HTTP.
-- Uso de Jira y herramientas de documentación.
-
----
-
-**Tipo de proyecto:** Proyecto práctico de formación QA  
-**Aplicación:** Urban Scooter  
-**Formación:** TripleTen
+- [Casos de teste web](web-testing/test-cases.md)
+- [Relatórios de bugs](web-testing/bug-reports.md)
+- [Casos de teste de API](api-testing/test-cases.md)
+- [Checklist de API](api-testing/api-checklist.md)
