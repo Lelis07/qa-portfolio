@@ -28,7 +28,7 @@ Casos de prueba funcionales, positivos y negativos, para el formulario "About Cu
 
 ## 📊 Resultado
 
-- **Web:** se identificaron defectos en las validaciones de los campos del formulario y se documentaron en Jira.
+- **Web:** se identificaron 6 defectos en la validación de los campos Nombre, Apellido y Dirección, documentados en Jira.
 - **API:** 9 casos ejecutados, 9 aprobados, 0 fallidos.
 
 ## 🛠️ Herramientas utilizadas
