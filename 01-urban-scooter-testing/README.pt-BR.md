@@ -28,7 +28,7 @@ Casos de teste funcionais, positivos e negativos, para o formulário "About Cust
 
 ## 📊 Resultado
 
-- **Web:** foram identificados defeitos nas validações dos campos do formulário, documentados no Jira.
+- **Web:** foram identificados 6 defeitos na validação dos campos Nome, Sobrenome e Endereço, documentados no Jira.
 - **API:** 9 casos executados, 9 aprovados, 0 com falha.
 
 ## 🛠️ Ferramentas utilizadas
