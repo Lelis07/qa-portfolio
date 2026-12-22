@@ -1,15 +1,19 @@
+# Pruebas de API
 
-# API Testing
+## Descripción del proyecto
 
-## Project Overview
+Esta sección contiene las actividades de pruebas de API realizadas para el proyecto Urban Scooter.
 
-This section contains the API testing activities performed for the Urban Scooter project.
+## Alcance
 
-## Scope
+- Creación de repartidores
+- Eliminación de repartidores
 
-- Courier creation
-- Courier deletion
+## Resultados
 
-## Test Documentation
+Se ejecutaron 9 casos de prueba: 9 aprobados y 0 fallidos.
 
-The test cases and execution results are documented in test-cases.md.
+## Documentación de pruebas
+
+- [Casos de prueba y resultados de ejecución](test-cases.md)
+- [Checklist de API](api-checklist.md)
