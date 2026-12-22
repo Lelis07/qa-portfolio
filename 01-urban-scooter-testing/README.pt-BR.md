@@ -28,7 +28,7 @@ Casos de teste funcionais, positivos e negativos, para o formulário "About Cust
 
 ## 📊 Resultado
 
-- **Web:** foram identificados 6 defeitos na validação dos campos Nome, Sobrenome e Endereço, documentados no Jira.
+- **Web:** 49 casos executados no Chrome e no Opera: 43 aprovados e 6 reprovados. Os 6 defeitos foram documentados no Jira.
 - **API:** 9 casos executados, 9 aprovados, 0 com falha.
 
 ## 🛠️ Ferramentas utilizadas
