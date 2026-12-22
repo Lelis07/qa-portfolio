@@ -1,56 +1,56 @@
-# Urban Scooter — Testes Web e de API
+# Urban Scooter — Pruebas Web y de API
 
 **Idiomas:** [Español](README.md) | [Português](README.pt-BR.md)
 
-Projeto prático de QA realizado durante a minha formação como Analista de QA na TripleTen.
+Proyecto práctico de QA realizado durante mi formación como Analista de QA en TripleTen.
 
-## 🎯 Objetivo do projeto
+## 🎯 Objetivo del proyecto
 
-Validar o formulário de pedido da aplicação web Urban Scooter e verificar os endpoints da API de criação e exclusão de entregadores.
+Validar el formulario de pedido de la aplicación web Urban Scooter y comprobar los endpoints de la API de creación y eliminación de repartidores.
 
-## 🧪 Metodologia
+## 🧪 Metodología
 
-### Testes web
-Casos de teste funcionais, positivos e negativos, para o formulário "About Customer" (primeira etapa do pedido).
+### Pruebas web
+Casos de prueba funcionales, positivos y negativos, para el formulario "About Customer" (primera etapa del pedido).
 
-- **Campos:** nome, sobrenome, endereço, estação de metrô e telefone
-- **Técnicas:** classes de equivalência, análise de valores limite, campos obrigatórios, caracteres permitidos e não permitidos
-- **Ambiente:** Google Chrome 85 ou superior e Opera 71 ou superior, resolução 1280 × 720
+- **Campos:** nombre, apellido, dirección, estación de metro y teléfono
+- **Técnicas:** clases de equivalencia, análisis de valores límite, campos obligatorios, caracteres permitidos y no permitidos
+- **Entorno:** Google Chrome 85 o superior y Opera 71 o superior, resolución 1280 × 720
 
-### Testes de API
+### Pruebas de API
 
-| Operação | Endpoint | Cenários |
+| Operación | Endpoint | Escenarios |
 | --- | --- | --- |
-| Criar entregador | `POST /api/v1/courier` | Criação correta, login existente, sem login, sem password |
-| Excluir entregador | `DELETE /api/v1/courier/:id` | Existente, duas vezes, inexistente, ID vazio, sem ID |
+| Crear repartidor | `POST /api/v1/courier` | Creación correcta, login existente, sin login, sin password |
+| Eliminar repartidor | `DELETE /api/v1/courier/:id` | Existente, dos veces, inexistente, ID vacío, sin ID |
 
-**Códigos HTTP verificados:** 201, 200, 400, 404 e 409
+**Códigos HTTP verificados:** 201, 200, 400, 404 y 409
 
 ## 📊 Resultado
 
-- **Web:** foram identificados defeitos nas validações dos campos do formulário, documentados no Jira.
-- **API:** 9 casos executados, 9 aprovados, 0 com falha.
+- **Web:** se identificaron defectos en las validaciones de los campos del formulario y se documentaron en Jira.
+- **API:** 9 casos ejecutados, 9 aprobados, 0 fallidos.
 
-## 🛠️ Ferramentas utilizadas
+## 🛠️ Herramientas utilizadas
 
 Jira · Google Chrome · Opera · GitHub
 
-## 📚 O que aprendi
+## 📚 Lo que aprendí
 
-- Criar e executar casos de teste positivos e negativos
-- Aplicar classes de equivalência e análise de valores limite
-- Identificar e documentar defeitos no Jira
-- Validar uma API pelos códigos HTTP
+- Diseñar y ejecutar casos de prueba positivos y negativos
+- Aplicar clases de equivalencia y análisis de valores límite
+- Identificar y documentar defectos en Jira
+- Validar una API mediante sus códigos HTTP
 
-## 🚀 Melhorias possíveis
+## 🚀 Mejoras posibles
 
-- Automatizar os 9 casos de API com Python e Pytest
-- Adicionar capturas como evidência dos resultados
-- Ampliar a cobertura para as próximas etapas do pedido e outros endpoints
+- Automatizar los 9 casos de API con Python y Pytest
+- Añadir capturas como evidencia de los resultados
+- Ampliar la cobertura a las siguientes etapas del pedido y a otros endpoints
 
-## 📁 Como ver o projeto
+## 📁 Cómo ver el proyecto
 
-- [Casos de teste web](web-testing/test-cases.md)
-- [Relatórios de bugs](web-testing/bug-reports.md)
-- [Casos de teste de API](api-testing/test-cases.md)
+- [Casos de prueba web](web-testing/test-cases.md)
+- [Informes de errores](web-testing/bug-reports.md)
+- [Casos de prueba de API](api-testing/test-cases.md)
 - [Checklist de API](api-testing/api-checklist.md)
