@@ -12,4 +12,4 @@ This section contains the API testing activities performed for the Urban Scooter
 
 ## Test Documentation
 
-The test cases and execution results will be documented in `test-cases.md`.
+The test cases and execution results are documented in test-cases.md.
