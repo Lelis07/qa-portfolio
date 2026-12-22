@@ -51,41 +51,41 @@
 
 | ID | Caso de prueba | Resultado esperado | Resultado real | Chrome | Opera |
 |---|---|---|---|---|---|
-| 1 | Introducir una dirección de entre 5 y 50 caracteres | La dirección debe aceptarse | Se muestra un error: "Insira um número válido" | FAIL (FP-4) | FAIL (FP-4) |
-| 2 | Introducir menos de 5 caracteres | La dirección debe rechazarse | La dirección se rechaza | PASS | PASS |
-| 3 | Introducir más de 50 caracteres | La dirección debe rechazarse | La dirección se rechaza | PASS | PASS |
-| 4 | Introducir letras latinas | La dirección debe aceptarse | La dirección se acepta | PASS | PASS |
-| 5 | Introducir letras cirílicas | La dirección debe rechazarse | La dirección se acepta | FAIL (FP-6) | FAIL (FP-6) |
-| 6 | Introducir espacios al principio | La dirección debe aceptarse | La dirección se acepta | PASS | PASS |
-| 7 | Introducir espacios entre palabras | La dirección debe aceptarse | La dirección se acepta | PASS | PASS |
-| 8 | Introducir espacios al final | La dirección debe aceptarse | La dirección se acepta | PASS | PASS |
-| 9 | Introducir un guion | La dirección debe aceptarse | La dirección se acepta | PASS | PASS |
-| 10 | Introducir caracteres especiales | La dirección debe rechazarse | La dirección se rechaza | PASS | PASS |
-| 11 | Introducir números | La dirección debe aceptarse | La dirección se acepta | PASS | PASS |
-| 12 | Introducir un punto | La dirección debe aceptarse | La dirección se acepta | PASS | PASS |
-| 13 | Introducir una coma | La dirección debe aceptarse | La dirección se acepta | PASS | PASS |
-| 15 | Dejar el campo vacío | El campo debe ser obligatorio | El formulario acepta el campo vacío | FAIL (FP-7) | FAIL (FP-7) |
+| 1 | Introducir una dirección de entre 5 y 50 caracteres | La dirección debe aceptarse | Se muestra un error: "Introduzca un número válido" | Reprobado (FP-4) | Reprobado (FP-4) |
+| 2 | Introducir menos de 5 caracteres | La dirección debe rechazarse | La dirección se rechaza | Aprobado | Aprobado |
+| 3 | Introducir más de 50 caracteres | La dirección debe rechazarse | La dirección se rechaza | Aprobado | Aprobado |
+| 4 | Introducir letras latinas | La dirección debe aceptarse | La dirección se acepta | Aprobado | Aprobado |
+| 5 | Introducir letras cirílicas | La dirección debe rechazarse | La dirección se acepta | Reprobado (FP-6) | Reprobado (FP-6) |
+| 6 | Introducir espacios al principio | La dirección debe aceptarse | La dirección se acepta | Aprobado | Aprobado |
+| 7 | Introducir espacios entre palabras | La dirección debe aceptarse | La dirección se acepta | Aprobado | Aprobado |
+| 8 | Introducir espacios al final | La dirección debe aceptarse | La dirección se acepta | Aprobado | Aprobado |
+| 9 | Introducir un guion | La dirección debe aceptarse | La dirección se acepta | Aprobado | Aprobado |
+| 10 | Introducir caracteres especiales | La dirección debe rechazarse | La dirección se rechaza | Aprobado | Aprobado |
+| 11 | Introducir números | La dirección debe aceptarse | La dirección se acepta | Aprobado | Aprobado |
+| 12 | Introducir un punto | La dirección debe aceptarse | La dirección se acepta | Aprobado | Aprobado |
+| 13 | Introducir una coma | La dirección debe aceptarse | La dirección se acepta | Aprobado | Aprobado |
+| 14 | Dejar el campo vacío | El campo debe ser obligatorio | El formulario acepta el campo vacío | Reprobado (FP-7) | Reprobado (FP-7) |
 
 ### 1.4 Campo: Estación de metro
 
 | ID | Caso de prueba | Resultado esperado | Resultado real | Chrome | Opera |
 |---|---|---|---|---|---|
-| 1 | Dejar el campo vacío | El campo debe ser obligatorio y mostrar un mensaje de error | El campo se rechaza y muestra un mensaje de error | PASS | PASS |
+| 1 | Dejar el campo vacío | El campo debe ser obligatorio y mostrar un mensaje de error | El campo se rechaza y muestra un mensaje de error | Aprobado | Aprobado |
 
 ### 1.5 Campo: Teléfono
 
 | ID | Caso de prueba | Resultado esperado | Resultado real | Chrome | Opera |
 |---|---|---|---|---|---|
-| 1 | Introducir un teléfono de 10, 11 o 12 dígitos | El teléfono debe aceptarse | El teléfono se acepta | PASS | PASS |
-| 2 | Introducir menos de 10 dígitos | El teléfono debe rechazarse | El teléfono se rechaza | PASS | PASS |
-| 3 | Introducir más de 12 dígitos | El teléfono debe rechazarse | El teléfono se rechaza | PASS | PASS |
-| 4 | Introducir números | El teléfono debe aceptarse | El teléfono se acepta | PASS | PASS |
-| 5 | Introducir el signo + al principio | El teléfono debe aceptarse | El teléfono se acepta | PASS | PASS |
-| 6 | Introducir el signo + al final | El teléfono debe rechazarse | El teléfono se rechaza | PASS | PASS |
-| 7 | Introducir letras latinas | El teléfono debe rechazarse | El teléfono se rechaza | PASS | PASS |
-| 8 | Introducir un guion | El teléfono debe rechazarse | El teléfono se rechaza | PASS | PASS |
-| 9 | Introducir otros símbolos especiales | El teléfono debe rechazarse | El teléfono se rechaza | PASS | PASS |
-| 10 | Dejar el campo vacío | El campo debe ser obligatorio | El campo se rechaza y muestra un mensaje de error | PASS | PASS |
+| 1 | Introducir un teléfono de 10, 11 o 12 dígitos | El teléfono debe aceptarse | El teléfono se acepta | Aprobado | Aprobado |
+| 2 | Introducir menos de 10 dígitos | El teléfono debe rechazarse | El teléfono se rechaza | Aprobado | Aprobado |
+| 3 | Introducir más de 12 dígitos | El teléfono debe rechazarse | El teléfono se rechaza | Aprobado | Aprobado |
+| 4 | Introducir números | El teléfono debe aceptarse | El teléfono se acepta | Aprobado | Aprobado |
+| 5 | Introducir el signo + al principio | El teléfono debe aceptarse | El teléfono se acepta | Aprobado | Aprobado |
+| 6 | Introducir el signo + al final | El teléfono debe rechazarse | El teléfono se rechaza | Aprobado | Aprobado |
+| 7 | Introducir letras latinas | El teléfono debe rechazarse | El teléfono se rechaza | Aprobado | Aprobado |
+| 8 | Introducir un guion | El teléfono debe rechazarse | El teléfono se rechaza | Aprobado | Aprobado |
+| 9 | Introducir otros símbolos especiales | El teléfono debe rechazarse | El teléfono se rechaza | Aprobado | Aprobado |
+| 10 | Dejar el campo vacío | El campo debe ser obligatorio | El campo se rechaza y muestra un mensaje de error | Aprobado | Aprobado |
 
 ---
 
@@ -97,3 +97,16 @@
 - **FP-5:** El campo Apellidos acepta más de 15 caracteres.
 - **FP-6:** El campo Dirección acepta caracteres cirílicos.
 - **FP-7:** El campo Dirección permite dejar el campo vacío.
+
+---
+
+## Resumen de resultados
+
+| Campo | Casos | Aprobados | Reprobados |
+|---|---:|---:|---:|
+| Nombre | 12 | 11 | 1 |
+| Apellidos | 12 | 10 | 2 |
+| Dirección | 14 | 11 | 3 |
+| Estación de metro | 1 | 1 | 0 |
+| Teléfono | 10 | 10 | 0 |
+| **Total** | **49** | **43** | **6** |
