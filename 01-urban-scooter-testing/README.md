@@ -28,7 +28,7 @@ Casos de prueba funcionales, positivos y negativos, para el formulario "About Cu
 
 ## 📊 Resultado
 
-- **Web:** se identificaron 6 defectos en la validación de los campos Nombre, Apellido y Dirección, documentados en Jira.
+- **Web:** 49 casos ejecutados en Chrome y Opera: 43 aprobados y 6 reprobados. Los 6 defectos se documentaron en Jira.
 - **API:** 9 casos ejecutados, 9 aprobados, 0 fallidos.
 
 ## 🛠️ Herramientas utilizadas
