@@ -3,7 +3,7 @@
 
 📍 Mieres, Astúrias, Espanha  
 📧 gustavohlelis@gmail.com  
-🔗 LinkedIn: https://www.linkedin.com/in/gustavo-henrique-diaz-costa-783168236/  
+🔗 LinkedIn: www.linkedin.com/in/ghdc 
 🔗 GitHub: https://github.com/Lelis07
 
 **Idiomas:** [Español](README.md) | [Português](README.pt-BR.md) | [English](README.en.md)
